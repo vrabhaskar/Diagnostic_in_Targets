@@ -194,7 +194,7 @@ void startCommunication()
   command_to_begintransmission();
   delay(500);
   collecting_status();
-  // -------- READ ERROR DATA --------
+ 
   printSlaveErrors("MCP9808  =", Target_addr[0]);
   printSlaveErrors("TSL2591  =", Target_addr[1]);
   printSlaveErrors("TCS34725 =", Target_addr[2]);
